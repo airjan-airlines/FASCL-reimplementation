@@ -1,0 +1,4 @@
+.env
+page_*.txt
+data/sp500.parquet
+checkpoints/
